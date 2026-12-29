@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Opening payment page</title></head>
+<body>
+<p id="msg">Opening payment page...</p>
+<script>
+  var id = new URLSearchParams(window.location.search).get("id");
+  if (id) {
+    window.location.replace("https://reliablesoft.co.in/QuickPay.aspx?OPID?" + encodeURIComponent(id));
+  } else {
+    document.getElementById("msg").textContent = "Invalid payment link.";
+  }
+</script>
+</body>
+</html>
